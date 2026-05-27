@@ -4,7 +4,7 @@ Perkenalkan, saya **Mokhammad Arifin Ilham**. Penguasa kegelapan yang sesekali t
 
 ### 📜 Tentang Saya (Menurut Data Manusia)
 - 🏰 **Markas Besar:** Cirebon, Indonesia
-- ⏳ **Usia Manusia:** 17 Tahun
+- ⏳ **Usia:** 17 Tahun
 - ⚧️ **Gender:** Raja Iblis 👑
 - 💻 **Misi Saat Ini:** Mengekspansi wilayah kekuasaan melalui barisan kode.
 
