@@ -4,15 +4,17 @@
 
 <p align="center">
   <a href="#proyek-pilihan">Proyek pilihan</a> ·
-  <a href="#di-balik-proyek">Di balik proyek</a> ·
+  <a href="#meja-kerja">Meja kerja</a> ·
   <a href="https://t.me/RuvantixaCommunity">Komunitas Telegram ↗</a>
 </p>
 
-# Halo, saya Ruvantixa 👋
+# <img src="./assets/icons/trace.svg" width="36" align="absmiddle" alt=""> Halo, saya Ruvantixa
 
 Saya suka mencari tahu apa yang terjadi setelah tombol di aplikasi ditekan: request apa yang dikirim, bagaimana server menjawab, dan bagaimana alur yang sama bisa dipakai dari terminal. Di sini saya membagikan klien lokal dan alat CLI yang lahir dari rasa penasaran itu.
 
-## Proyek pilihan
+<a name="proyek-pilihan"></a>
+
+## <img src="./assets/icons/terminal.svg" width="30" align="absmiddle" alt=""> Proyek pilihan
 
 | Proyek | Apa yang bisa kamu lakukan |
 | :--- | :--- |
@@ -21,12 +23,20 @@ Saya suka mencari tahu apa yang terjadi setelah tombol di aplikasi ditekan: requ
 
 [Lihat semua repositori →](https://github.com/ruvantixaofficial?tab=repositories)
 
-## Di balik proyek
+<a name="meja-kerja"></a>
 
-Saya mulai dengan memetakan komunikasi aplikasi mobile dengan servernya. Setelah format request dan responsnya jelas, saya merangkai alurnya menjadi perintah CLI dan mencatat temuan supaya orang lain bisa mempelajarinya.
+## <img src="./assets/icons/layers.svg" width="30" align="absmiddle" alt=""> Meja kerja
 
-Untuk pengembangan sehari-hari, saya memakai **TypeScript, Node.js, Git, dan Linux**. Saya juga bereksperimen dengan **OpenCode** untuk ngoding di terminal, serta **OmniRoute** dan **9router** untuk mengatur penggunaan beberapa model AI.
+![TypeScript](https://img.shields.io/badge/TypeScript-222640?style=flat-square&logo=typescript&logoColor=8DCBFF)
+![Node.js](https://img.shields.io/badge/Node.js-222640?style=flat-square&logo=nodedotjs&logoColor=84EDD9)
+![Git](https://img.shields.io/badge/Git-222640?style=flat-square&logo=git&logoColor=FFAD93)
+![Linux](https://img.shields.io/badge/Linux-222640?style=flat-square&logo=linux&logoColor=F7D682)
 
-## 💬 Ngobrol bareng
+Biasanya saya mulai dari satu interaksi di aplikasi, lalu menelusuri request dan responsnya. Kalau alurnya sudah jelas, saya ubah jadi perintah CLI dan tulis cara memakainya. Saat ngoding di terminal, saya memakai **OpenCode** dan bereksperimen dengan **OmniRoute** serta **9router** untuk berpindah model AI.
 
-Punya ide perintah CLI atau mau ngobrol soal cara kerja aplikasi? Mampir ke [Komunitas Ruvantixa di Telegram](https://t.me/RuvantixaCommunity). Kalau mau menghubungi saya langsung, kirim pesan ke [@ruvantixa](https://t.me/ruvantixa).
+## <img src="./assets/icons/send.svg" width="30" align="absmiddle" alt=""> Ngobrol bareng
+
+Punya ide perintah CLI atau penasaran cara kerja sebuah aplikasi? Mampir ke komunitas atau kirim pesan langsung.
+
+[![Gabung komunitas Ruvantixa](https://img.shields.io/badge/Telegram-Komunitas_Ruvantixa-514780?style=for-the-badge&logo=telegram&logoColor=84EDD9&labelColor=171B33)](https://t.me/RuvantixaCommunity)
+[![Kirim pesan ke @ruvantixa](https://img.shields.io/badge/Pesan-@ruvantixa-305E60?style=for-the-badge&logo=telegram&logoColor=BDAFFF&labelColor=171B33)](https://t.me/ruvantixa)
