@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36255514/README.md)
+
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:6366f1&height=200&section=header&text=Ruvantixa&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Reverse%20Engineering%20%7C%20AI-assisted%20developer%20%7C%20Jakarta,%20Indonesia&descAlignY=58&descSize=15" width="100%" alt="header"/>
 
